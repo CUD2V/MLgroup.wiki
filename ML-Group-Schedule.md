@@ -1,0 +1,28 @@
+<table>
+  <tr>
+    <th>Date</th>
+    <th>Place</th>
+    <th>Readings</th>
+    <th>Facilitator</th>
+  </tr>
+  <tr>
+    <td>Jan 30 2018, 2:00pm</td>
+    <td>1103 ED2 N</td>
+    <td><a href="https://arxiv.org/abs/1710.09829">Dynamic Routing Between Capsules</a> by Sabour et al., <a href = 
+      "https://openreview.net/forum?id=HJWLfGWRb">Matrix Capsules with EM Routing</a> by Hinton et al.</td>
+    <td>Efr&eacute;n Cruz Cort&eacute;s</td>
+  </tr>
+  <tr>
+    <td>Feb 13 2018, 2:00pm</td>
+    <td>1103 ED2 N</td>
+    <td><a href = "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf">Deep Learning</a> by LeCun et al.</td>
+    <td>Fuyong Xing and James King</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+</table>
