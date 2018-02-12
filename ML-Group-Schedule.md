@@ -8,7 +8,7 @@
   <tr>
     <td>Jan 30 2018, 2:00pm</td>
     <td>1103 ED2 N</td>
-    <td><a href="https://arxiv.org/abs/1710.09829">Dynamic Routing Between Capsules</a> by Sabour et al., <a href = 
+    <td><a href="https://arxiv.org/abs/1710.09829", target="_blank">Dynamic Routing Between Capsules</a> by Sabour et al., <a href = 
       "https://openreview.net/forum?id=HJWLfGWRb">Matrix Capsules with EM Routing</a> by Hinton et al.</td>
     <td>Efr&eacute;n Cruz Cort&eacute;s</td>
   </tr>
