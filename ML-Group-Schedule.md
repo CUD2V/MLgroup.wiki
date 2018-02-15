@@ -19,7 +19,7 @@
     <td>1103 ED2 N</td>
     <td><a href = "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf">Deep Learning</a> by LeCun et al.</td>
     <td>Fuyong Xing and James King</td>
-    <td>DL Slides</td>
+    <td><a href="https://github.com/CUD2V/MLgroup/blob/master/dl_presentation.pdf" target="_blank">DL Slides</a></td>
   </tr>
   <tr>
     <td></td>
