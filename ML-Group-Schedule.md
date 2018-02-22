@@ -22,6 +22,13 @@
     <td><a href="https://github.com/CUD2V/MLgroup/blob/master/dl_presentation.pdf" target="_blank">DL Slides</a></td>
   </tr>
   <tr>
+    <td>Feb 27 2018, 2:00pm</td>
+    <td>1103 ED2 N</td>
+    <td><a href = "https://arxiv.org/abs/1411.5899" target = _blank>Falling Rule Lists</a> by Wang and Rudin, <a href = "https://arxiv.org/abs/1602.04938" target = "_blank">Why Should I Trust You?</a> by Ribeiro et al.</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
     <td></td>
     <td></td>
     <td></td>
