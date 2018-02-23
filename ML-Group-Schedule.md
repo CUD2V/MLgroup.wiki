@@ -1,3 +1,4 @@
+&loawast; Stands for 1103 ED2 N
 <table>
   <tr>
     <th>Date</th>
