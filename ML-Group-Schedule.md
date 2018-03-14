@@ -35,7 +35,7 @@
     <td><a href = "https://arxiv.org/abs/1611.03530">Understanding Deep Learning Requires Rethinking Generalization</a>
  by Zhang et al.</td>
     <td>Chris Gignoux</td>
-    <td></td>
+    <td>< a href = "https://github.com/CUD2V/MLgroup/blob/master/CRG.MLJC.0318.pptx">Slides</a></td>
   </tr>
   <tr>
     <td></td>
