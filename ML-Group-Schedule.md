@@ -37,6 +37,13 @@
     <td>Chris Gignoux</td>
     <td><a href = "https://github.com/CUD2V/MLgroup/blob/master/CRG.MLJC.0318.pptx">Slides</a></td>
   </tr>
+<tr>
+    <td>March 27 2018, 2:00pm</td>
+    <td>&lowast;</td>
+    <td><a href = "https://www.nature.com/articles/nature24270">Mastering the Game of Go Without Human Kcnowledge</a> by Silver et al., <a href = "https://www.nature.com/articles/nature16961">Mastering the Game of Go With Deep Neural Networks and Tree Search</a> by Silver et al.</td>
+    <td>Xuhong Zhang</td>
+    <td></td>
+  </tr>
   <tr>
     <td></td>
     <td></td>
