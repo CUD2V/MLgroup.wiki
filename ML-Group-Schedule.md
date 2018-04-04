@@ -45,6 +45,13 @@
     <td></td>
   </tr>
   <tr>
+    <td>April 10, 2018, 2:00pm</td>
+    <td>&lowast;</td>
+    <td><a href="https://arxiv.org/abs/1707.07045">End-to-end Neural Coreference Resolution</a> by Lee et al.</td>
+    <td>Negacy Hailu</td>
+    <td></td>
+  </tr>
+  <tr>
     <td></td>
     <td></td>
     <td></td>
