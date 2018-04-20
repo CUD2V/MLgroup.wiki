@@ -1,62 +1,62 @@
-&lowast; Stands for 1103 ED2 N
-Watch video stream <a href = "https://ucdenver.zoom.us/j/972570482">here</a>.
+All meetings held at 1103 ED2 N unless otherwise indicated
+<p>Watch video stream <a href = "https://ucdenver.zoom.us/j/972570482">here</a>.</p>
 <table>
   <tr>
     <th>Date</th>
-    <th>Place</th>
     <th>Readings</th>
     <th>Facilitator</th>
     <th>Materials</th>
+    <th>Comments</th>
   </tr>
   <tr>
     <td>Jan 30 2018, 2:00pm</td>
-    <td>&lowast;</td>
     <td><a href="https://arxiv.org/abs/1710.09829" target="_top">Dynamic Routing Between Capsules</a> by Sabour et al., <a href = 
       "https://openreview.net/forum?id=HJWLfGWRb" target="_blank">Matrix Capsules with EM Routing</a> by Hinton et al.</td>
     <td>Efr&eacute;n Cruz Cort&eacute;s</td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Feb 13 2018, 2:00pm</td>
-    <td>&lowast;</td>
     <td><a href = "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf">Deep Learning</a> by LeCun et al.</td>
     <td>Fuyong Xing and James King</td>
     <td><a href="https://github.com/CUD2V/MLgroup/blob/master/dl_presentation.pdf" target="_blank">Deep Learning Slides</a></td>
+    <td></td>
   </tr>
   <tr>
     <td>Feb 27 2018, 2:00pm</td>
-    <td>&lowast;</td>
     <td><a href = "https://arxiv.org/abs/1411.5899" target = _blank>Falling Rule Lists</a> by Wang and Rudin, <a href = "https://arxiv.org/abs/1602.04938" target = "_blank">Why Should I Trust You?</a> by Ribeiro et al.</td>
     <td>Debashis Ghosh</td>
     <td><a href = "https://github.com/CUD2V/MLgroup/blob/master/explain.pdf"> Explainable ML Slides</a></td>
+    <td></td>
   </tr>
   <tr>
     <td>March 13 2018, 2:00pm</td>
-    <td>&lowast;</td>
     <td><a href = "https://arxiv.org/abs/1611.03530">Understanding Deep Learning Requires Rethinking Generalization</a>
  by Zhang et al.</td>
     <td>Chris Gignoux</td>
     <td><a href = "https://github.com/CUD2V/MLgroup/blob/master/CRG.MLJC.0318.pptx">Slides</a></td>
+    <td></td>
   </tr>
 <tr>
     <td>March 27 2018, 2:00pm</td>
-    <td>&lowast;</td>
     <td><a href = "https://www.nature.com/articles/nature24270">Mastering the Game of Go Without Human Kcnowledge</a> by Silver et al., <a href = "https://www.nature.com/articles/nature16961">Mastering the Game of Go With Deep Neural Networks and Tree Search</a> by Silver et al.</td>
     <td>Xuhong Zhang</td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
     <td>April 10, 2018, 2:00pm</td>
-    <td>&lowast;</td>
     <td><a href="https://arxiv.org/abs/1707.07045">End-to-end Neural Coreference Resolution</a> by Lee et al.</td>
     <td>Negacy Hailu</td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
     <td>April 24, 2018, 2:00pm</td>
-    <td>&lowast;</td>
     <td><a href = "https://arxiv.org/abs/1410.3831">An exact mapping between the Variational Renormalization Group and Deep Learning</a> by Mehta and Schwab.</td>
     <td>Brian Ross</td>
+    <td></td>
     <td></td>
   </tr>
 
