@@ -49,7 +49,7 @@ All meetings held at 1103 ED2 N unless otherwise indicated
     <td>April 10, 2018, 2:00pm</td>
     <td><a href="https://arxiv.org/abs/1707.07045">End-to-end Neural Coreference Resolution</a> by Lee et al.</td>
     <td>Negacy Hailu</td>
-    <td></td>
+    <td>Author's <a href = "http://kentonl.com/pub/lhlz-emnlp.2017.slides.pdf">slides</a></td>
     <td></td>
   </tr>
   <tr>
