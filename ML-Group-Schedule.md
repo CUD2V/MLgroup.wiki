@@ -1,4 +1,5 @@
 &lowast; Stands for 1103 ED2 N
+Watch video stream <a href = "https://ucdenver.zoom.us/j/972570482">here</a>.
 <table>
   <tr>
     <th>Date</th>
@@ -52,10 +53,10 @@
     <td></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>April 24, 2018, 2:00pm</td>
+    <td>&lowast;</td>
+    <td><a href = "https://arxiv.org/abs/1410.3831">An exact mapping between the Variational Renormalization Group and Deep Learning</a> by Mehta and Schwab.</td>
+    <td>Brian Ross</td>
     <td></td>
   </tr>
 
