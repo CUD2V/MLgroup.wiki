@@ -56,7 +56,7 @@ All meetings held at 1103 ED2 N unless otherwise indicated
     <td>April 24, 2018, 2:00pm</td>
     <td><a href = "https://arxiv.org/abs/1410.3831">An exact mapping between the Variational Renormalization Group and Deep Learning</a> by Mehta and Schwab.</td>
     <td>Brian Ross</td>
-    <td></td>
+    <td><a href = "https://github.com/CUD2V/MLgroup/blob/master/180424_ML_Jclub.pdf">Slides</a></td>
     <td></td>
   </tr>
 
