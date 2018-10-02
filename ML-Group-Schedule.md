@@ -1,4 +1,4 @@
-All meetings held at 1103 ED2 N unless otherwise indicated
+All meetings held at Skaggs School of Pharmacy, V20-1108 Multipurpose Room unless otherwise indicated
 <p>Watch video stream <a href = "https://ucdenver.zoom.us/j/972570482">here</a>.</p>
 <table>
   <tr>
