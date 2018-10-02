@@ -59,5 +59,13 @@ All meetings held at 1103 ED2 N unless otherwise indicated
     <td><a href = "https://github.com/CUD2V/MLgroup/blob/master/180424_ML_Jclub.pdf">Slides</a></td>
     <td></td>
   </tr>
+  <tr>
+    <th>October 02, 2018, 2:00pm</th>
+    <th><a href = "https://arxiv.org/abs/1701.06675">Dynamic Mortality Risk Predictions in Pediatric Critical Care Using Recurrent Neural Networks
+</a></th>
+    <th>Debashis Ghosh</th>
+    <th>Materials</th>
+    <th>Skaggs School of Pharmacy, V20-1108 Multipurpose Room</th>
+  </tr>
 
 </table>
