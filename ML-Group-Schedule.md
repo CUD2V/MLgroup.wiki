@@ -64,7 +64,7 @@ All meetings held at Skaggs School of Pharmacy, V20-1108 Multipurpose Room unles
     <th><a href = "https://arxiv.org/abs/1701.06675">Dynamic Mortality Risk Predictions in Pediatric Critical Care Using Recurrent Neural Networks
 </a></th>
     <th>Debashis Ghosh</th>
-    <th>Materials</th>
+    <th><a href = "https://towardsdatascience.com/illustrated-guide-to-lstms-and-gru-s-a-step-by-step-explanation-44e9eb85bf21">LSTM tutorial</a></th>
     <th>Skaggs School of Pharmacy, V20-1108 Multipurpose Room</th>
   </tr>
 
