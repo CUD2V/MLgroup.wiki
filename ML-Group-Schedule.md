@@ -70,7 +70,7 @@ All meetings held at Skaggs School of Pharmacy, V20-1108 Multipurpose Room unles
     <th>Oct 16, 2018</th>
     <th>Readings</th>
     <th>Mike Rosenberg and Prem Tiwari</th>
-    <th>Materials</th>
+    <th><a href = "https://github.com/CUD2V/MLgroup/blob/master/ML_working_group_slides.pptx">slides</a></th>
     <th>Comments</th>
   </tr>
 
