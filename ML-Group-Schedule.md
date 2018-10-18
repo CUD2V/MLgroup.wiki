@@ -66,5 +66,12 @@ All meetings held at Skaggs School of Pharmacy, V20-1108 Multipurpose Room unles
     <th><a href = "https://github.com/CUD2V/MLgroup/blob/master/recurrentnn.pdf">Slides</a> and <a href = "https://towardsdatascience.com/illustrated-guide-to-lstms-and-gru-s-a-step-by-step-explanation-44e9eb85bf21">LSTM tutorial</a></th>
     <th>Skaggs School of Pharmacy, V20-1108 Multipurpose Room</th>
   </tr>
+  <tr>
+    <th>Oct 16, 2018</th>
+    <th>Readings</th>
+    <th>Mike Rosenberg and Prem Tiwari</th>
+    <th>Materials</th>
+    <th>Comments</th>
+  </tr>
 
 </table>
