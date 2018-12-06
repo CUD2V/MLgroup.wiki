@@ -67,14 +67,21 @@ All meetings held at Skaggs School of Pharmacy, V20-1108 Multipurpose Room unles
     <th>Skaggs School of Pharmacy, V20-1108 Multipurpose Room</th>
   </tr>
   <tr>
-    <th>Nov 27, 2018</th>
+    <th>Oct 16, 2018</th>
     <th>Readings</th>
     <th>Mike Rosenberg and Prem Tiwari</th>
     <th><a href = "https://github.com/CUD2V/MLgroup/blob/master/ML_working_group_slides.pptx">slides</a></th>
     <th>Comments</th>
   </tr>
   <tr>
-    <th>Date</th>
+    <th>Nov 13, 2018</th>
+    <th>Readings</th>
+    <th>Zhang Yonghua, Graham Denny, Cruz Cortés Efrén</th>
+    <th>Materials</th>
+    <th>Comments</th>
+  </tr>
+  <tr>
+    <th>Nov 27, 2018</th>
     <th>Readings</th>
     <th>Matt Hergot</th>
     <th><a href = "https://www.youtube.com/watch?v=9JpdAg6uMXs">GAN Video<\a>, <a href = "https://www.youtube.com/watch?v=ErfnhcEV1O8">cross-entropy video<\a>, and slides</th>
