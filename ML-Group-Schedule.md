@@ -75,9 +75,9 @@ All meetings held at Skaggs School of Pharmacy, V20-1108 Multipurpose Room unles
   </tr>
   <tr>
     <th>Nov 13, 2018</th>
-    <th>Readings</th>
+    <th>Ongoing Research</th>
     <th>Zhang Yonghua, Graham Denny, Cruz Cortés Efrén</th>
-    <th>Materials</th>
+    <th><a href = "https://github.com/CUD2V/MLgroup/blob/master/MLRG%20presentation.pdf">slides<\a></th>
     <th>Comments</th>
   </tr>
   <tr>
