@@ -1,4 +1,4 @@
-All meetings held at Skaggs School of Pharmacy, V20-1108 Multipurpose Room unless otherwise indicated
+All meetings held at Room 2106, Ed 2 North unless otherwise indicated
 <p>Watch video stream <a href = "https://ucdenver.zoom.us/j/972570482">here</a>.</p>
 <table>
   <tr>
@@ -11,7 +11,8 @@ All meetings held at Skaggs School of Pharmacy, V20-1108 Multipurpose Room unles
   <tr>
     <td>Jan 30 2018, 2:00pm</td>
     <td><a href="https://arxiv.org/abs/1710.09829" target="_top">Dynamic Routing Between Capsules</a> by Sabour et al., <a href = 
-      "https://openreview.net/forum?id=HJWLfGWRb" target="_blank">Matrix Capsules with EM Routing</a> by Hinton et al.</td>
+      "https://openreview.net/forum?id=HJWLfGWRb" target="_blank">Matrix Capsules with EM Routing</a> by Hinton et al. 
+ </td>
     <td>Efr&eacute;n Cruz Cort&eacute;s</td>
     <td></td>
     <td></td>
@@ -38,7 +39,7 @@ All meetings held at Skaggs School of Pharmacy, V20-1108 Multipurpose Room unles
     <td><a href = "https://github.com/CUD2V/MLgroup/blob/master/CRG.MLJC.0318.pptx">Slides</a></td>
     <td></td>
   </tr>
-<tr>
+  <tr>
     <td>March 27 2018, 2:00pm</td>
     <td><a href = "https://www.nature.com/articles/nature24270">Mastering the Game of Go Without Human Kcnowledge</a> by Silver et al., <a href = "https://www.nature.com/articles/nature16961">Mastering the Game of Go With Deep Neural Networks and Tree Search</a> by Silver et al.</td>
     <td>Xuhong Zhang</td>
@@ -71,21 +72,34 @@ All meetings held at Skaggs School of Pharmacy, V20-1108 Multipurpose Room unles
     <th>Readings</th>
     <th>Mike Rosenberg and Prem Tiwari</th>
     <th><a href = "https://github.com/CUD2V/MLgroup/blob/master/ML_working_group_slides.pptx">slides</a></th>
-    <th>Comments</th>
+    <th></th>
   </tr>
   <tr>
     <th>Nov 13, 2018</th>
     <th>Ongoing Research</th>
     <th>Zhang Yonghua, Graham Denny, Cruz Cortés Efrén</th>
     <th><a href = "https://github.com/CUD2V/MLgroup/blob/master/MLRG%20presentation.pdf">slides<\a></th>
-    <th>Comments</th>
+    <th></th>
   </tr>
   <tr>
     <th>Nov 27, 2018</th>
     <th>Readings</th>
     <th>Matt Hergot</th>
     <th><a href = "https://www.youtube.com/watch?v=9JpdAg6uMXs">GAN Video<\a>, <a href = "https://www.youtube.com/watch?v=ErfnhcEV1O8">cross-entropy video<\a>, and slides</th>
+    <th></th>
+  </tr>
+  <tr>
+    <th>FEB 05, 2019</th>
+    <th><a href = "https://www.nature.com/articles/s42256-018-0005-0">Causal Deconvolution by Algorithmic Generative Models</a> by Zenil et al.</th>
+    <th>Efr&eacute;n Cruz Cort&eacute;s</th>
+    <th><a href = "https://github.com/CUD2V/MLgroup/blob/master/Causal%20Deconvolution%20by%20Algorithmic%20Generative%20Models%20-%20MLRG.pdf"></a></th>
+    <th></th>
+  </tr>
+  <tr>
+    <th>MAR 05, 2019</th>
+    <th><a href = "https://arxiv.org/pdf/1806.07366.pdf">Neural Ordinary Differential Equations</a> by Chen et al.</th>
+    <th>Olivier Simon</th>
+    <th>Materials</th>
     <th>Comments</th>
   </tr>
-
 </table>
