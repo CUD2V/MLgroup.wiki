@@ -92,7 +92,7 @@ All meetings held at Room 2106, Ed 2 North unless otherwise indicated
     <th>FEB 05, 2019</th>
     <th><a href = "https://www.nature.com/articles/s42256-018-0005-0">Causal Deconvolution by Algorithmic Generative Models</a> by Zenil et al.</th>
     <th>Efr&eacute;n Cruz Cort&eacute;s</th>
-    <th><a href = "https://github.com/CUD2V/MLgroup/blob/master/Causal%20Deconvolution%20by%20Algorithmic%20Generative%20Models%20-%20MLRG.pdf"></a></th>
+    <th><a href = "https://github.com/CUD2V/MLgroup/blob/master/Causal%20Deconvolution%20by%20Algorithmic%20Generative%20Models%20-%20MLRG.pdf">Slides</a></th>
     <th></th>
   </tr>
   <tr>
