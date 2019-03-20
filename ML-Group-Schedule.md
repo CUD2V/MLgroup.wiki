@@ -102,4 +102,11 @@ All meetings held at Room 2106, Ed 2 North unless otherwise indicated
     <th>Materials</th>
     <th>Comments</th>
   </tr>
+<tr>
+    <th>Mar 19, 2019</th>
+    <th><a href = "https://d4mucfpksywv.cloudfront.net/better-language-models/language-models.pdf">Language Models are Unsupervised Multitask Learners<\a> by Radford et al., <a href = "https://openai.com/blog/better-language-models/">openAI blog post<\a>, <a href = "https://github.com/openai/gpt-2">github rep<\a></th>
+    <th>Seth Russell</th>
+    <th><a href = "https://github.com/magic-lantern/gpt2_reading_group_presentation">slides and Jupyter notebooks<\a></th>
+    <th>Comments</th>
+  </tr>
 </table>
