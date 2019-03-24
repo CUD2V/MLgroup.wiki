@@ -99,7 +99,7 @@ All meetings held at Room 2106, Ed 2 North unless otherwise indicated
     <th>MAR 05, 2019</th>
     <th><a href = "https://arxiv.org/pdf/1806.07366.pdf">Neural Ordinary Differential Equations</a> by Chen et al.</th>
     <th>Olivier Simon</th>
-    <th>Materials</th>
+    <th><a href = "https://github.com/CUD2V/MLgroup/blob/master/190219NeuralODEsTalk_OS.pptx">slides</a></th>
     <th>Comments</th>
   </tr>
 <tr>
